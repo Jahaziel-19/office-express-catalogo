@@ -1,0 +1,96 @@
+@import 'tailwindcss';
+
+/*
+ * Tokens de diseño de la aplicación.
+ * En Tailwind v4 cada variable --color-* genera utilidades (bg-, text-, border-…).
+ */
+@theme {
+  --color-bg: #f5f7fd;
+  --color-surface: #ffffff;
+  --color-ink: #0e1838;
+  --color-muted: #59628a;
+  --color-line: #e2e6f3;
+  --color-primary: #1d3bc4;
+  --color-primary-ink: #ffffff;
+  --color-primary-soft: #e8ecfb;
+  --color-accent: #ffc61a;
+  --color-tile: #eef1fb;
+  --color-nav: #1d3bc4;
+  --color-hero: #0f1f66;
+  --color-sun-soft: #fff6d6;
+  --color-danger: #b72d25;
+  --color-ok: #1b7f4f;
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius-btn: 8px;
+  --radius-card: 10px;
+  --radius-pill: 20px;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Contenedor central y utilidades. */
+.wrap {
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: max(16px, env(safe-area-inset-left, 0px));
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}

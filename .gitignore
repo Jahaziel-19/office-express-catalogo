@@ -1,0 +1,34 @@
+# ===== Entorno / secretos =====
+.env
+.env.*
+!.env.example
+
+# ===== Prototipo y material local (no se publica) =====
+office-express.html
+.screenshots/
+
+# ===== Python / Django =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+*.sqlite3
+db.sqlite3
+backend/staticfiles/
+backend/media/
+
+# ===== Node / Vite =====
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# ===== Editores / SO =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
